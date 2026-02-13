@@ -1,0 +1,58 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README_DEPLOYMENT.md
+!REMOTE_ACCESS.md
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Runtime logs (will be generated in container)
+*.csv
+*.txt
+!requirements.txt
+
+# Model artifacts (we'll copy specific ones)
+# *.joblib
+# *.pkl
+
+# Docker files
+Dockerfile
+docker-compose.yml
+.dockerignore
+.env
+.env.example
+
+# Deployment scripts
+*.ps1
+*.sh
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py

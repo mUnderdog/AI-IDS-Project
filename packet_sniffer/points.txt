@@ -1,0 +1,6 @@
+07-09-25
+- Right now I only tried to sniff timestamp, src_ip, dst_ip, protocol, length. But to, of course, improve accuracy I need more features, which I will extract later. I'll use this log file to train my model.
+- Now the problem is that the sniffer will keep overwriting the old file as we wrote mode = 'w', so we will not be using these logs to train our model. We'll train our model on NSL-KDD and CIC-IDS datasets.
+- Now let's extend the sniffer to make the log file be more closer to those datasets.
+- Okay so I updated the sniffer and added more details to capture like src_port, dst_port and tcp_flags
+- We can also add flow-level features (like number of packets per flow, average packet size, flow duration) to make the logs look closer to CIC-IDS
